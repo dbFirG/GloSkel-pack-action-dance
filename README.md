@@ -23,3 +23,7 @@ Animation pack for [Glo.Skel](https://github.com/dbFirG/Glo-Skel). BVH files on 
 | 13 | Диско | Disco | `disco.bvh` | 1.0 с |
 | 14 | Робот | Robot dance | `robot.bvh` | 3.0 с |
 | 15 | Плавание кролем | Crawl swim | `swim.bvh` | 1.6 с |
+
+## Создатели / Creators
+
+[dbFirG](https://github.com/dbFirG)
