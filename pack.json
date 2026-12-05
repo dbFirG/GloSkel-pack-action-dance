@@ -1,0 +1,181 @@
+{
+ "id": "03_action_dance",
+ "name": {
+  "ru": "Бой, спорт и танцы",
+  "en": "Combat, sport and dance",
+  "zh": "格斗、运动与舞蹈"
+ },
+ "description": {
+  "ru": "15 анимаций: удары, броски, зарядка и танцы.",
+  "en": "15 animations: strikes, throws, workout and dances.",
+  "zh": "15个动画：出拳、投掷、健身与舞蹈。"
+ },
+ "count": 15,
+ "animations": [
+  {
+   "file": "jab.bvh",
+   "name": {
+    "ru": "Прямые удары",
+    "en": "Jabs",
+    "zh": "直拳"
+   },
+   "seconds": 1.0,
+   "frames": 30,
+   "loop": true
+  },
+  {
+   "file": "hook.bvh",
+   "name": {
+    "ru": "Боковые удары",
+    "en": "Hooks",
+    "zh": "勾拳"
+   },
+   "seconds": 1.2,
+   "frames": 36,
+   "loop": true
+  },
+  {
+   "file": "kick.bvh",
+   "name": {
+    "ru": "Прямой удар ногой",
+    "en": "Front kick",
+    "zh": "正踢"
+   },
+   "seconds": 1.2,
+   "frames": 36,
+   "loop": true
+  },
+  {
+   "file": "side_kick.bvh",
+   "name": {
+    "ru": "Боковой удар ногой",
+    "en": "Side kick",
+    "zh": "侧踢"
+   },
+   "seconds": 1.3,
+   "frames": 39,
+   "loop": true
+  },
+  {
+   "file": "guard.bvh",
+   "name": {
+    "ru": "Боевая стойка",
+    "en": "Guard stance",
+    "zh": "格斗站姿"
+   },
+   "seconds": 1.6,
+   "frames": 48,
+   "loop": true
+  },
+  {
+   "file": "arm_circles.bvh",
+   "name": {
+    "ru": "Вращение руками",
+    "en": "Arm circles",
+    "zh": "手臂绕环"
+   },
+   "seconds": 2.0,
+   "frames": 60,
+   "loop": true
+  },
+  {
+   "file": "jumping_jack.bvh",
+   "name": {
+    "ru": "Прыжки «звезда»",
+    "en": "Jumping jacks",
+    "zh": "开合跳"
+   },
+   "seconds": 1.0,
+   "frames": 30,
+   "loop": true
+  },
+  {
+   "file": "toe_touch.bvh",
+   "name": {
+    "ru": "Наклоны к ногам",
+    "en": "Toe touches",
+    "zh": "弯腰触脚"
+   },
+   "seconds": 2.4,
+   "frames": 72,
+   "loop": true
+  },
+  {
+   "file": "throw.bvh",
+   "name": {
+    "ru": "Бросок мяча",
+    "en": "Ball throw",
+    "zh": "投球"
+   },
+   "seconds": 1.4,
+   "frames": 42,
+   "loop": true
+  },
+  {
+   "file": "swing.bvh",
+   "name": {
+    "ru": "Замах мечом",
+    "en": "Sword swing",
+    "zh": "挥剑"
+   },
+   "seconds": 1.4,
+   "frames": 42,
+   "loop": true
+  },
+  {
+   "file": "step_dance.bvh",
+   "name": {
+    "ru": "Танец: шаг в сторону",
+    "en": "Dance: step touch",
+    "zh": "舞蹈：并步"
+   },
+   "seconds": 1.0,
+   "frames": 30,
+   "loop": true
+  },
+  {
+   "file": "hip_dance.bvh",
+   "name": {
+    "ru": "Танец бёдрами",
+    "en": "Hip dance",
+    "zh": "摆胯舞"
+   },
+   "seconds": 1.2,
+   "frames": 36,
+   "loop": true
+  },
+  {
+   "file": "disco.bvh",
+   "name": {
+    "ru": "Диско",
+    "en": "Disco",
+    "zh": "迪斯科"
+   },
+   "seconds": 1.0,
+   "frames": 30,
+   "loop": true
+  },
+  {
+   "file": "robot.bvh",
+   "name": {
+    "ru": "Робот",
+    "en": "Robot dance",
+    "zh": "机械舞"
+   },
+   "seconds": 3.0,
+   "frames": 90,
+   "loop": true
+  },
+  {
+   "file": "swim.bvh",
+   "name": {
+    "ru": "Плавание кролем",
+    "en": "Crawl swim",
+    "zh": "自由泳"
+   },
+   "seconds": 1.6,
+   "frames": 48,
+   "loop": true
+  }
+ ]
+}
